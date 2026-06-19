@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body id="top">
+
+    <header>
+        <div class="logo">
+            <a href="#top" class="home-icon"><i class="fas fa-home"></i></a>
+            <span class="my-name">Soumajit Dutta</span> </div>
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Project Details</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#recommendations">Recommendations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="profile-section">
+        <h1 class="profile-name">Soumajit Dutta</h1> <p class="personalized-summary">
+            I am a Computer Science Engineering student with a strong focus on algorithmic problem-solving, data mining, and scalable software architecture. I specialize in building minimalist, high-performance applications and exploring the intersections of machine learning and cloud infrastructure.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-google"></i>
+                <h3>Google Cloud Platform</h3>
+                <p>Cloud Logging, Document AI, Dialogflow</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-project-diagram"></i>
+                <h3>Data Structures & Algorithms</h3>
+                <p>Graph Theory, Optimization, Big O Analysis</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas class="fas fa-brain"></i>
+                <h3>Machine Learning</h3>
+                <p>Clustering (K-Means, DBSCAN), Regression</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Project Details</h2>
+        <div class="project-list">
+            <div class="project-item">
+                <h3>AI-Powered Crop Yield Prediction and Optimization</h3>
+                <p>Developed for the Smart India Hackathon. Utilizes machine learning models to analyze soil and weather data, optimizing agricultural output.</p>
+            </div>
+            <div class="project-item">
+                <h3>Algorithmic Pathfinding Visualizer</h3>
+                <p>A web-based tool that visualizes Dijkstra's, Kruskal's, and Prim's algorithms to demonstrate shortest path and minimum spanning tree concepts in real-time.</p>
+            </div>
+            <div class="project-item">
+                <h3>Customer Segmentation Engine</h3>
+                <p>Implemented hierarchical clustering and Apriori algorithms to analyze transaction datasets and extract meaningful purchasing patterns.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="recommendations">
+        <h2>Recommendations</h2>
+        <div id="recommendation-list">
+            <div class="recommendation-card">
+                <p>"An exceptional engineer with a deep understanding of complex data structures and a meticulous approach to software design." - Colleague A</p>
+            </div>
+            <div class="recommendation-card">
+                <p>"Their work on the Crop Yield Prediction model demonstrated a profound ability to apply machine learning to real-world problems." - Mentor B</p>
+            </div>
+            <div class="recommendation-card">
+                <p>"Consistently delivers high-quality, bug-free code. A highly reliable team member during the entire SDLC." - Project Manager C</p>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <h3>Leave a Recommendation</h3>
+            <form id="recommendationForm" onsubmit="submitRecommendation(event)">
+                <input type="text" id="recName" placeholder="Soumajit Dutta" required>
+                <textarea id="recText" rows="4" placeholder="Your Recommendation" required></textarea>
+                <button type="submit">Submit Recommendation</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="popup" class="popup-hidden">
+        <div class="popup-content">
+            <p>Thank you! Your recommendation has been added successfully.</p>
+            <button onclick="closePopup()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
